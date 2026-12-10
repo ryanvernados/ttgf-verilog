@@ -22,9 +22,9 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
+  ui[0]: "Pause Animation"
+  ui[1]: "Invert Colours"
+  ui[2]: "Fast Animation"
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
@@ -50,6 +50,6 @@ pinout:
   uio[5]: ""
   uio[6]: ""
   uio[7]: ""
-
+  
 # Do not change!
 yaml_version: 6
