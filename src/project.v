@@ -200,11 +200,15 @@ module tt_um_vga_ryan_plasma (
                invert_colours ? ~blue_value :
                                 blue_value;
 
-    // Suppress unused input warnings
+    // Mark unused inputs and intentionally discarded phase/colour bits.
     wire _unused = &{
         ena,
         ui_in[7:3],
-        uio_in
+        uio_in,
+        time_b[5:4],
+        red_wave[5:0],
+        green_wave[5:0],
+        blue_wave[5:0]
     };
 
 endmodule
